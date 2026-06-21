@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interel — Premium Solar Technologies</title>
+    <!-- Include Inter and Space Grotesk fonts from src/index.css via stylesheet linking -->
+    <link rel="stylesheet" href="/src/index.css" />
+    <!-- Lucide icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-amber-400 selection:text-slate-900">
+    
+    <!-- Skiplink for accessibility -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 bg-amber-500 text-slate-950 px-4 py-2 rounded-lg font-medium tracking-wide z-50">
+      Skip to content
+    </a>
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-slate-900 text-slate-300 py-2.5 px-4 text-center text-xs md:text-sm font-medium border-b border-slate-800 transition-colors">
+      <span class="inline-flex items-center gap-1.5">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+        <span>Federal Tax Credit covers 30% of system costs. <span class="text-amber-400 font-semibold underline cursor-pointer hover:text-amber-300">See your eligibility &rarr;</span></span>
+      </span>
+    </div>
+
+    <!-- Header Navigation -->
+    <header id="site-header" class="sticky top-0 z-40 bg-slate-950/80 backdrop-blur-md border-b border-white/[0.08] transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20">
+          
+          <!-- Logo -->
+          <a href="#" class="flex items-center gap-2.5 group" id="brand-logo">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-amber-500 to-yellow-400 flex items-center justify-center shadow-lg shadow-amber-500/10 group-hover:scale-105 transition-transform">
+              <i data-lucide="sun" class="w-6 h-6 text-slate-950 stroke-[2.5]"></i>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-display text-2xl font-bold tracking-tight text-white leading-none">interel</span>
+              <span class="text-[9px] text-amber-500 tracking-[0.25em] font-semibold uppercase leading-none mt-1">Solar Tech</span>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav class="hidden md:flex items-center gap-8" aria-label="Main Navigation">
+            <a href="#benefits" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Benefits</a>
+            <a href="#estimator" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Estimator</a>
+            <a href="#energy-cycle" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Power Cycle</a>
+            <a href="#technology" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Technology</a>
+            <a href="#portfolio" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">Case Studies</a>
+            <a href="#faq" class="text-sm font-medium text-slate-300 hover:text-white transition-colors">FAQs</a>
+          </nav>
+
+          <!-- Desktop CTA -->
+          <div class="hidden md:flex items-center gap-4">
+            <a href="tel:+18005553735" class="text-xs font-semibold tracking-wider text-slate-300 hover:text-white transition-colors flex items-center gap-1.5">
+              <i data-lucide="phone" class="w-4 h-4 text-emerald-500"></i>
+              <span>1-800-555-EREL</span>
+            </a>
+            <a href="#consultation" id="header-cta" class="inline-flex items-center justify-center px-5 py-2.5 text-xs font-bold tracking-wider text-slate-950 bg-amber-400 hover:bg-amber-300 active:bg-amber-500 rounded-xl transition-all shadow-md shadow-amber-500/5 hover:scale-[1.02] shimmer-btn">
+              GET FREE PROPOSAL
+            </a>
+          </div>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" id="mobile-menu-toggle" class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/5 focus:outline-none transition-colors" aria-controls="mobile-menu" aria-expanded="false">
+            <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
+            <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-slate-950 border-t border-slate-850 px-4 py-6 space-y-4 shadow-2xl transition-all duration-300">
+        <div class="flex flex-col gap-3">
+          <a href="#benefits" class="mobile-nav-link text-base font-medium text-slate-300 hover:text-white py-2 block">Benefits</a>
+          <a href="#estimator" class="mobile-nav-link text-base font-medium text-slate-300 hover:text-white py-2 block">Savings Estimator</a>
+          <a href="#energy-cycle" class="mobile-nav-link text-base font-medium text-slate-300 hover:text-white py-2 block">Intelligent Energy Cycle</a>
+          <a href="#technology" class="mobile-nav-link text-base font-medium text-slate-300 hover:text-white py-2 block">Core Technologies</a>
+          <a href="#portfolio" class="mobile-nav-link text-base font-medium text-slate-300 hover:text-white py-2 block">Case Studies</a>
+          <a href="#faq" class="mobile-nav-link text-base font-medium text-slate-300 hover:text-white py-2 block">Common Questions</a>
+        </div>
+        <div class="pt-4 border-t border-white/[0.08] flex flex-col gap-3">
+          <a href="tel:+18005553735" class="text-sm font-semibold text-slate-300 py-2 flex items-center gap-2">
+            <i data-lucide="phone" class="w-5 h-5 text-emerald-500"></i>
+            <span>1-800-555-EREL</span>
+          </a>
+          <a href="#consultation" class="mobile-nav-link inline-flex items-center justify-center w-full py-3.5 text-center font-bold text-slate-950 bg-amber-400 hover:bg-amber-300 rounded-xl transition-all">
+            GET FREE PROPOSAL
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+
+      <!-- Hero Section -->
+      <section class="relative bg-slate-950 text-white pt-10 pb-20 md:pb-28 lg:pt-16 lg:pb-36 overflow-hidden">
+        <!-- SVG Radial Background for Premium Depth -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-amber-500/10 via-slate-950/40 to-slate-950 z-0"></div>
+        <div class="absolute top-1/4 left-1/10 w-96 h-96 bg-emerald-500/5 blur-[120px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            
+            <!-- Hero Text Left -->
+            <div class="lg:col-span-7 space-y-8 text-center lg:text-left">
+              <!-- Label badge -->
+              <span class="inline-flex items-center gap-1.5 bg-slate-900 border border-white/10 px-3.5 py-1.5 rounded-full text-xs font-semibold text-amber-400 uppercase tracking-wider mx-auto lg:mx-0">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                The Next Generation of Solar Autonomy
+              </span>
+
+              <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.1]">
+                Powering Architectural Independence with <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-300">Interel Systems</span>
+              </h1>
+
+              <p class="text-base sm:text-lg lg:text-xl text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                Engineering high-capacity photovoltaic arrays paired with intelligent storage matrixes. Enjoy complete gridside self-sufficiency and severe savings from day one.
+              </p>
+
+              <!-- Stats Band in Hero -->
+              <div class="grid grid-cols-3 gap-4 py-4 border-y border-white/[0.08] max-w-lg mx-auto lg:mx-0">
+                <div>
+                  <p class="font-display text-2xl sm:text-3xl font-bold text-amber-400">22.8%</p>
+                  <p class="text-[11px] uppercase tracking-wider text-slate-400 font-medium">Cell Efficiency</p>
+                </div>
+                <div>
+                  <p class="font-display text-2xl sm:text-3xl font-bold text-white">$0</p>
+                  <p class="text-[11px] uppercase tracking-wider text-slate-400 font-medium">Down Financing</p>
+                </div>
+                <div>
+                  <p class="font-display text-2xl sm:text-3xl font-bold text-emerald-400">25-Yr</p>
+                  <p class="text-[11px] uppercase tracking-wider text-slate-400 font-medium">Warranty</p>
+                </div>
+              </div>
+
+              <!-- Buttons -->
+              <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                <a href="#estimator" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-xl text-sm font-bold tracking-wider text-slate-950 bg-amber-400 hover:bg-amber-300 transition-all shadow-xl shadow-amber-500/10 hover:scale-[1.02]">
+                  ANALYZE MY ROOF
+                  <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </a>
+                <a href="#energy-cycle" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-4 rounded-xl text-sm font-bold tracking-wider text-white bg-slate-900 hover:bg-slate-800 border border-white/10 transition-all hover:scale-[1.02]">
+                  EXPLORE TECHNOLOGY
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero Graphic Right -->
+            <div class="lg:col-span-5 relative">
+              <div class="relative max-w-sm sm:max-w-md mx-auto aspect-square rounded-3xl bg-slate-900 border border-white/10 shadow-2xl p-6 overflow-hidden">
+                <!-- Glowing grid background inside visual box -->
+                <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-amber-500/10 via-slate-950/0 to-slate-950 pointer-events-none"></div>
+                
+                <!-- Solar House Diagram / Tech mockup -->
+                <div class="h-full w-full flex flex-col justify-between relative z-10">
+                  <!-- Header inside mockup -->
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-mono text-slate-400 uppercase tracking-widest flex items-center gap-1.5">
+                      <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                      Interel Active Control
+                    </span>
+                    <span class="bg-amber-500/20 text-amber-300 text-[10px] uppercase tracking-wider px-2 py-0.5 rounded font-bold font-mono">15.4 kW ACTIVE</span>
+                  </div>
+
+                  <!-- Central visual: Solar panel outline + Sun Rays glowing -->
+                  <div class="my-6 flex flex-col items-center justify-center">
+                    <div class="relative flex items-center justify-center py-6">
+                      <!-- Pulsing sun rays -->
+                      <div class="absolute w-28 h-28 bg-amber-400/10 rounded-full blur-xl animate-pulse-slow"></div>
+                      <div class="w-20 h-20 rounded-2xl bg-slate-800 border-2 border-amber-400/60 flex items-center justify-center relative shadow-lg shadow-amber-500/10">
+                        <i data-lucide="zap" class="w-10 h-10 text-amber-400 animate-bounce"></i>
+                      </div>
+                      
+                      <!-- Energy path arrows to storage -->
+                      <div class="absolute -right-16 top-1/2 -translate-y-1/2 flex items-center gap-1">
+                        <i data-lucide="chevron-right" class="w-4 h-4 text-amber-400 animate-pulse"></i>
+                        <div class="w-10 h-[2px] bg-amber-400/40"></div>
+                      </div>
+                      
+                      <!-- Energy storage element -->
+                      <div class="absolute -right-32 top-1/2 -translate-y-1/2 w-14 h-14 bg-slate-950 border border-emerald-500/40 rounded-xl flex flex-col items-center justify-center">
+                        <i data-lucide="battery-charging" class="w-6 h-6 text-emerald-400"></i>
+                        <span class="text-[8px] font-mono font-bold text-emerald-400 mt-0.5">92%</span>
+                      </div>
+
+                      <!-- Arrow pointing to Home -->
+                      <div class="absolute -left-16 top-1/2 -translate-y-1/2 flex items-center gap-1">
+                        <div class="w-10 h-[2px] bg-teal-400/40"></div>
+                        <i data-lucide="chevron-left" class="w-4 h-4 text-teal-400 animate-pulse"></i>
+                      </div>
+
+                      <!-- Home icon -->
+                      <div class="absolute -left-32 top-1/2 -translate-y-1/2 w-14 h-14 bg-slate-950 border border-teal-500/40 rounded-xl flex flex-col items-center justify-center">
+                        <i data-lucide="home" class="w-6 h-6 text-teal-400"></i>
+                        <span class="text-[8px] font-mono font-bold text-teal-400 mt-0.5">3.4 kW</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Telemetry Grid -->
+                  <div class="grid grid-cols-2 gap-3.5 bg-slate-950/70 p-4 rounded-xl border border-white/[0.05]">
+                    <div>
+                      <span class="text-[10px] text-slate-400 block font-mono">ANNUAL OFFSET</span>
+                      <span class="text-base font-bold text-white font-display" id="hero-offset-metric">14.8 Tons CO₂</span>
+                    </div>
+                    <div>
+                      <span class="text-[10px] text-slate-400 block font-mono">BATTERY PREDICTIVITY</span>
+                      <span class="text-base font-bold text-white font-display">Optimal Smart-Grid</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits Section (Why Interel) -->
+      <section id="benefits" class="py-20 md:py-28 bg-white" aria-labelledby="benefits-title">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <!-- Section Header -->
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-xs font-semibold text-emerald-600 uppercase tracking-widest block">Core Strengths</span>
+            <h2 id="benefits-title" class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+              Why Discerning Property Owners Trust Interel
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg">
+              We design and execute custom electrical generation networks that provide grid detachment, architectural synergy, and uncompromising output.
+            </p>
+          </div>
+
+          <!-- Benefits Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <!-- Benefit card 1 -->
+            <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 hover:border-amber-400/40 transition-all duration-300 hover:shadow-xl group">
+              <div class="w-12 h-12 rounded-xl bg-amber-500/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="shield-check" class="w-6 h-6 text-amber-500"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Architectural Integration</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                No bulky arrays. We analyze roof slope, construction materials, and surrounding aesthetics to install sleek, low-profile structures that complement contemporary architecture.
+              </p>
+            </div>
+
+            <!-- Benefit card 2 -->
+            <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 hover:border-amber-400/40 transition-all duration-300 hover:shadow-xl group">
+              <div class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="trending-up" class="w-6 h-6 text-emerald-500"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Elite Tier 1 Module Yields</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Only utilizing high-grade monocrystalline cell architecture that keeps generating power even during cloud-cover or low ambient conditions.
+              </p>
+            </div>
+
+            <!-- Benefit card 3 -->
+            <div class="bg-slate-50 rounded-2xl p-8 border border-slate-200/60 hover:border-amber-400/40 transition-all duration-300 hover:shadow-xl group">
+              <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                <i data-lucide="cpu" class="w-6 h-6 text-blue-500"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold text-slate-900 mb-3">Autonomous Optimization</h3>
+              <p class="text-slate-600 text-sm leading-relaxed">
+                Microprocessing firmware regulates how and when solar power charges your battery backup system or returns profits back into the municipal grid dynamically.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Calculator / Estimator Section -->
+      <section id="estimator" class="py-20 md:py-28 bg-slate-900 text-white relative overflow-hidden" aria-labelledby="estimator-title">
+        <!-- Subtle backlighting -->
+        <div class="absolute bottom-0 right-0 w-[500px] h-[500px] bg-amber-500/5 blur-[150px] rounded-full pointer-events-none"></div>
+        <div class="absolute top-0 left-0 w-[300px] h-[300px] bg-emerald-500/5 blur-[100px] rounded-full pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block">Instant Feasibility Study</span>
+            <h2 id="estimator-title" class="font-display text-3xl sm:text-4xl font-bold tracking-tight">
+              Calculate Your Solar Generative Footprint
+            </h2>
+            <p class="text-slate-400 text-base sm:text-lg">
+              Set your current electricity metrics to see how much energy your roof can produce and what your absolute cash return could be over time.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+            
+            <!-- Controls Form Column (LHS 5 cols) -->
+            <div class="lg:col-span-5 bg-slate-950/70 p-6 md:p-8 rounded-3xl border border-white/[0.08] flex flex-col justify-between spacing-y-6">
+              
+              <!-- Input slider -->
+              <div class="space-y-4 mb-6">
+                <div class="flex justify-between items-center">
+                  <label for="monthly-bill" class="text-sm font-semibold text-slate-200">Average Monthly Electric Bill</label>
+                  <span class="text-2xl font-bold text-amber-400 font-display" id="bill-display">$250</span>
+                </div>
+                <input 
+                  type="range" 
+                  id="monthly-bill" 
+                  min="100" 
+                  max="1200" 
+                  step="25" 
+                  value="250" 
+                  class="w-full accent-amber-500 h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer focus:outline-none"
+                  aria-valuemin="100"
+                  aria-valuemax="1200"
+                  aria-valuenow="250"
+                  aria-valuetext="$250 per month"
+                />
+                <div class="flex justify-between text-[11px] text-slate-500 font-mono">
+                  <span>$100</span>
+                  <span>$600</span>
+                  <span>$1,200</span>
+                </div>
+              </div>
+
+              <!-- Sunlight Exposure Segment Selector -->
+              <div class="space-y-4 mb-6">
+                <span class="text-sm font-semibold text-slate-200 block">Annual Sunlight / Roof Exposure</span>
+                <div class="grid grid-cols-3 gap-2.5" role="radiogroup" aria-label="Sunlight Exposure Options">
+                  
+                  <button type="button" data-exposure="shaded" class="exposure-btn border border-white/10 hover:border-amber-400/50 bg-slate-900/60 hover:bg-slate-900 p-3 rounded-xl text-center focus:outline-none transition-all flex flex-col items-center justify-center group" aria-checked="false" role="radio">
+                    <i data-lucide="cloud" class="w-5 h-5 text-slate-400 group-hover:text-amber-400 mb-1.5"></i>
+                    <span class="text-xs font-semibold block text-slate-300">Shaded</span>
+                    <span class="text-[9px] text-slate-500 block uppercase">Partial</span>
+                  </button>
+
+                  <button type="button" data-exposure="moderate" class="exposure-btn border-2 border-amber-500/80 bg-amber-500/10 p-3 rounded-xl text-center focus:outline-none transition-all flex flex-col items-center justify-center group" aria-checked="true" role="radio">
+                    <i data-lucide="cloud-sun" class="w-5 h-5 text-amber-400 mb-1.5"></i>
+                    <span class="text-xs font-bold block text-white">Moderate</span>
+                    <span class="text-[9px] text-amber-400 block uppercase">Decent</span>
+                  </button>
+
+                  <button type="button" data-exposure="sunny" class="exposure-btn border border-white/10 hover:border-amber-400/50 bg-slate-900/60 hover:bg-slate-900 p-3 rounded-xl text-center focus:outline-none transition-all flex flex-col items-center justify-center group" aria-checked="false" role="radio">
+                    <i data-lucide="sun" class="w-5 h-5 text-slate-400 group-hover:text-amber-400 mb-1.5"></i>
+                    <span class="text-xs font-semibold block text-slate-300">Sunny</span>
+                    <span class="text-[9px] text-slate-500 block uppercase">Unblocked</span>
+                  </button>
+
+                </div>
+              </div>
+
+              <!-- Roof Material Segment Selector -->
+              <div class="space-y-4 mb-6">
+                <span class="text-sm font-semibold text-slate-200 block">Roof Structural Type</span>
+                <div class="grid grid-cols-2 gap-2.5" role="radiogroup" aria-label="Roof Structural Options">
+                  
+                  <button type="button" data-roof="composite" class="roof-btn border-2 border-amber-500/80 bg-amber-500/10 p-3 rounded-xl text-left focus:outline-none transition-all flex justify-between items-center" aria-checked="true" role="radio">
+                    <span class="text-xs font-medium block text-white">Shingle Asphalt</span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                  </button>
+
+                  <button type="button" data-roof="tile" class="roof-btn border border-white/10 hover:border-amber-400/50 bg-slate-900/60 hover:bg-slate-900 p-3 rounded-xl text-left focus:outline-none transition-all flex justify-between items-center" aria-checked="false" role="radio">
+                    <span class="text-xs font-medium block text-slate-300">Spanish Tile</span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+                  </button>
+
+                  <button type="button" data-roof="metal" class="roof-btn border border-white/10 hover:border-amber-400/50 bg-slate-900/60 hover:bg-slate-900 p-3 rounded-xl text-left focus:outline-none transition-all flex justify-between items-center" aria-checked="false" role="radio">
+                    <span class="text-xs font-medium block text-slate-300">Standing Metal Seam</span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+                  </button>
+
+                  <button type="button" data-roof="flat" class="roof-btn border border-white/10 hover:border-amber-400/50 bg-slate-900/60 hover:bg-slate-900 p-3 rounded-xl text-left focus:outline-none transition-all flex justify-between items-center" aria-checked="false" role="radio">
+                    <span class="text-xs font-medium block text-slate-300">Commercial / Flat</span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+                  </button>
+
+                </div>
+              </div>
+
+              <!-- Quick CTA in form card -->
+              <div class="pt-4 border-t border-white/[0.08]">
+                <p class="text-xs text-slate-400 flex items-start gap-2 leading-relaxed">
+                  <i data-lucide="info" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span>Calculations base on real average municipal rates ($0.22/kWh) and standard regional irradiance averages.</span>
+                </p>
+              </div>
+
+            </div>
+
+            <!-- Results Metrics Dashboard (RHS 7 cols) -->
+            <div class="lg:col-span-7 bg-slate-950 p-6 md:p-8 rounded-3xl border-2 border-amber-500/35 relative flex flex-col justify-between overflow-hidden">
+              <div class="absolute top-0 right-0 py-1.5 px-3 bg-amber-500/20 text-amber-300 text-[10px] font-mono tracking-wider uppercase font-bold border-bl rounded-bl-xl border-l border-b border-amber-500/30">
+                Live Estimates
+              </div>
+
+              <div class="space-y-8">
+                <!-- Top Header -->
+                <div class="flex items-center gap-3">
+                  <div class="w-10 h-10 rounded-xl bg-amber-400/15 flex items-center justify-center">
+                    <i data-lucide="calculator" class="w-5 h-5 text-amber-400"></i>
+                  </div>
+                  <div>
+                    <h3 class="font-display text-lg font-bold text-white">Your Tailored Generation Plan</h3>
+                    <p class="text-xs text-slate-400">Interel High-Efficiency Smart Array Solution</p>
+                  </div>
+                </div>
+
+                <!-- Primary saving digits -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-slate-900/60 p-5 rounded-2xl border border-white/[0.04]">
+                  <div>
+                    <span class="text-slate-400 text-xs uppercase tracking-wider block font-medium">Estimated First-Year Savings</span>
+                    <span class="font-display text-4xl sm:text-5xl font-black text-amber-400 mt-1 block" id="calc-yr-savings">$2,100</span>
+                    <span class="text-[11px] text-emerald-400 mt-1 flex items-center gap-1">
+                      <i data-lucide="trending-up" class="w-3.5 h-3.5"></i>
+                      Approx. 84% Reduction
+                    </span>
+                  </div>
+                  <div>
+                    <span class="text-slate-400 text-xs uppercase tracking-wider block font-medium">Estimated 25-Year Long Savings</span>
+                    <span class="font-display text-4xl sm:text-5xl font-black text-white mt-1 block" id="calc-tot-savings">$63,000</span>
+                    <span class="text-[11px] text-slate-400 mt-1">Hedge against compounding utility inflation</span>
+                  </div>
+                </div>
+
+                <!-- System Spec Grid -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+                  
+                  <div class="bg-slate-900 p-4 rounded-xl border border-white/[0.02] flex items-center gap-3">
+                    <i data-lucide="zap" class="w-5 h-5 text-amber-400"></i>
+                    <div>
+                      <span class="text-[10px] text-slate-400 uppercase tracking-wider block">Recommended System</span>
+                      <span class="text-sm font-bold text-white block mt-0.5" id="calc-sys-size">8.4 kW</span>
+                    </div>
+                  </div>
+
+                  <div class="bg-slate-900 p-4 rounded-xl border border-white/[0.02] flex items-center gap-3">
+                    <i data-lucide="layout-grid" class="w-5 h-5 text-amber-400"></i>
+                    <div>
+                      <span class="text-[10px] text-slate-400 uppercase tracking-wider block">Est. Panel Count</span>
+                      <span class="text-sm font-bold text-white block mt-0.5" id="calc-panel-count">21 Panels</span>
+                    </div>
+                  </div>
+
+                  <div class="bg-slate-900 p-4 rounded-xl border border-white/[0.02] flex items-center gap-3 col-span-2 sm:col-span-1">
+                    <i data-lucide="piggy-bank" class="w-5 h-5 text-emerald-400"></i>
+                    <div>
+                      <span class="text-[10px] text-slate-400 uppercase tracking-wider block">Payback Period</span>
+                      <span class="text-sm font-bold text-emerald-400 block mt-0.5" id="calc-payback">5.8 Years</span>
+                    </div>
+                  </div>
+
+                </div>
+
+                <!-- Environmental equivalence widgets -->
+                <div>
+                  <h4 class="text-xs uppercase tracking-widest text-slate-500 font-mono font-semibold mb-3">Greenhouse Footprint Offset Equivalent (Annual)</h4>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                    
+                    <div class="bg-emerald-950/20 border border-emerald-500/20 rounded-xl p-3.5 flex items-center gap-3">
+                      <div class="w-8 h-8 rounded-lg bg-emerald-500/10 flex items-center justify-center shrink-0">
+                        <i data-lucide="trees" class="w-4 h-4 text-emerald-400"></i>
+                      </div>
+                      <div>
+                        <span class="text-[9px] text-emerald-300 uppercase block font-semibold">TREES PLANTED</span>
+                        <span class="text-sm font-bold text-white" id="calc-trees">98 Trees</span>
+                      </div>
+                    </div>
+
+                    <div class="bg-sky-950/20 border border-sky-500/20 rounded-xl p-3.5 flex items-center gap-3">
+                      <div class="w-8 h-8 rounded-lg bg-sky-500/10 flex items-center justify-center shrink-0">
+                        <i data-lucide="leaf" class="w-4 h-4 text-sky-400"></i>
+                      </div>
+                      <div>
+                        <span class="text-[9px] text-sky-300 uppercase block font-semibold">Tons CO₂ PREVENTED</span>
+                        <span class="text-sm font-bold text-white" id="calc-carbon">4.8 Tons</span>
+                      </div>
+                    </div>
+
+                    <div class="bg-indigo-950/20 border border-indigo-500/20 rounded-xl p-3.5 flex items-center gap-3">
+                      <div class="w-8 h-8 rounded-lg bg-indigo-500/10 flex items-center justify-center shrink-0">
+                        <i data-lucide="car" class="w-4 h-4 text-indigo-400"></i>
+                      </div>
+                      <div>
+                        <span class="text-[9px] text-indigo-300 uppercase block font-semibold">EV MILES POWERED</span>
+                        <span class="text-sm font-bold text-white" id="calc-miles">11,200 mi</span>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Visual Action button -->
+              <div class="pt-6 border-t border-white/[0.08] mt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <span class="text-xs text-slate-400 max-w-sm text-center sm:text-left">Secure lock on custom quotes. No credit pull required. Free rooftop modeling included.</span>
+                <a href="#consultation" id="calc-lead-cta" class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 font-bold text-xs tracking-wider text-slate-950 bg-amber-400 hover:bg-amber-300 rounded-xl transition-all shadow-lg hover:scale-105 select-none">
+                  LOCK THIS ESTIMATE
+                  <i data-lucide="lock" class="w-3.5 h-3.5 ml-1.5"></i>
+                </a>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Active Day/Night Simulation (Intelligent Storage cycle) -->
+      <section id="energy-cycle" class="py-20 md:py-28 bg-slate-50 relative" aria-labelledby="cycle-title">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- Left Info column -->
+            <div class="lg:col-span-5 space-y-6">
+              <span class="text-xs font-semibold text-emerald-600 uppercase tracking-widest block">Virtual Demonstration</span>
+              <h2 id="cycle-title" class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 leading-tight">
+                24-Hour Adaptive Self-Charging Matrix
+              </h2>
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Conventional panels feed power backwards without plan. Interel active battery systems cache excess afternoon generation in physical solid-state arrays, deploying the reserve during evening price spikes or outages.
+              </p>
+
+              <!-- Selector tabs for Day stages -->
+              <div class="space-y-3 pt-4" role="tablist" aria-label="Energy Cycle Stages">
+                
+                <button type="button" data-cycle-step="morning" class="cycle-tab-btn border-l-4 border-amber-500 bg-amber-500/5 p-4 rounded-r-xl w-full text-left transition-all focus:outline-none flex items-start gap-3" role="tab" aria-selected="true">
+                  <div class="w-8 h-8 rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-500 shrink-0">
+                    <i data-lucide="sunrise" class="w-4.5 h-4.5"></i>
+                  </div>
+                  <div>
+                    <span class="text-xs font-mono font-bold text-amber-600 uppercase">Phase 1: Sunrise (06:00 - 10:00)</span>
+                    <span class="font-display font-bold text-slate-900 block text-sm">Gentle Generation Activation</span>
+                    <span class="text-xs text-slate-500 block mt-0.5">As dawn breaks, clean energy activates to support internal household loading first. Grid draw reduces to zero.</span>
+                  </div>
+                </button>
+
+                <button type="button" data-cycle-step="afternoon" class="cycle-tab-btn border-l-4 border-transparent hover:bg-slate-100 p-4 rounded-r-xl w-full text-left transition-all focus:outline-none flex items-start gap-3" role="tab" aria-selected="false">
+                  <div class="w-8 h-8 rounded-lg bg-amber-500/15 flex items-center justify-center text-slate-500 shrink-0">
+                    <i data-lucide="sun" class="w-4.5 h-4.5"></i>
+                  </div>
+                  <div>
+                    <span class="text-xs font-mono font-bold text-slate-500 uppercase">Phase 2: Peak Sun (11:00 - 15:00)</span>
+                    <span class="font-display font-bold text-slate-700 block text-sm">Maximum Battery Battery Buffer</span>
+                    <span class="text-xs text-slate-500 block mt-0.5">Generation surges. The house draws power directly from panels, while surplus energy charges the solid-state Interel unit.</span>
+                  </div>
+                </button>
+
+                <button type="button" data-cycle-step="evening" class="cycle-tab-btn border-l-4 border-transparent hover:bg-slate-100 p-4 rounded-r-xl w-full text-left transition-all focus:outline-none flex items-start gap-3" role="tab" aria-selected="false">
+                  <div class="w-8 h-8 rounded-lg bg-amber-500/15 flex items-center justify-center text-slate-500 shrink-0">
+                    <i data-lucide="sunset" class="w-4.5 h-4.5"></i>
+                  </div>
+                  <div>
+                    <span class="text-xs font-mono font-bold text-slate-500 uppercase">Phase 3: Grid Shifting (17:00 - 21:00)</span>
+                    <span class="font-display font-bold text-slate-700 block text-sm">Peak Rate Autonomy Deployment</span>
+                    <span class="text-xs text-slate-500 block mt-0.5">Municipal rates spike under demand. The Interel system isolates the home, powering heavy appliances purely from battery reserves.</span>
+                  </div>
+                </button>
+
+              </div>
+            </div>
+
+            <!-- Right Visual Interactive Demonstration (RHS 7 cols) -->
+            <div class="lg:col-span-7 bg-slate-900 rounded-3xl p-6 md:p-8 border border-slate-800 shadow-2xl relative text-white overflow-hidden aspect-[4/3] flex flex-col justify-between">
+              
+              <!-- Gradient glow adapting with active cycles -->
+              <div id="cycle-glow" class="absolute inset-0 bg-[radial-gradient(circle_at_top,_#F59E0B,_transparent_25%)] opacity-30 transition-all duration-700 pointer-events-none"></div>
+
+              <!-- Top Status Display -->
+              <div class="flex items-center justify-between border-b border-slate-800 pb-4 relative z-10">
+                <div class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-500" id="cycle-status-light"></span>
+                  <span class="text-xs font-mono uppercase tracking-wider text-slate-400" id="cycle-status-title">Morning Activity</span>
+                </div>
+                <div class="text-xs font-mono bg-slate-800 py-1 px-2.5 rounded text-amber-400" id="cycle-status-time">08:00 AM</div>
+              </div>
+
+              <!-- Centered Live Vector Graphic Dashboard -->
+              <div class="relative flex items-center justify-center h-48 my-auto z-10">
+                
+                <!-- Sun / Star visual element in sky -->
+                <div id="cycle-sky-element" class="absolute top-2 w-14 h-14 rounded-full bg-amber-400 flex items-center justify-center shadow-lg shadow-amber-400/20 transition-all duration-700 transform translate-y-0">
+                  <i data-lucide="sun" class="w-7 h-7 text-slate-950 animate-spin-slow"></i>
+                </div>
+
+                <!-- House outline diagram with active lines -->
+                <div class="mt-8 flex flex-col items-center">
+                  <div class="w-24 h-20 bg-slate-950/90 border border-slate-700 rounded-xl flex flex-col items-center justify-center shadow-inner relative">
+                    <i data-lucide="home" class="w-8 h-8 text-slate-300 transition-colors duration-700" id="cycle-house-icon"></i>
+                    <span class="text-[10px] font-mono mt-1 text-slate-400" id="cycle-house-status">Active Draw</span>
+                  </div>
+                  <div class="flex items-center gap-8 mt-5">
+                    
+                    <!-- Battery storage -->
+                    <div class="flex flex-col items-center">
+                      <div class="w-12 h-14 rounded-lg bg-slate-950 border border-slate-700 flex flex-col items-center justify-center relative p-1.5">
+                        <div class="w-7 h-10 bg-slate-900 border border-slate-800 rounded relative overflow-hidden flex flex-col justify-end">
+                          <!-- Filled progress height changing dynamically -->
+                          <div id="cycle-battery-liquid" class="w-full bg-emerald-500 rounded-sm transition-all duration-700 h-[30%]"></div>
+                        </div>
+                      </div>
+                      <span class="text-[9px] uppercase tracking-wider text-slate-500 mt-1">Matrix Storage</span>
+                      <span class="text-xs font-bold text-slate-300 font-mono mt-0.5" id="cycle-battery-val">30%</span>
+                    </div>
+
+                    <!-- Municipal Grid connection status -->
+                    <div class="flex flex-col items-center">
+                      <div class="w-12 h-14 rounded-lg bg-slate-950 border border-slate-700 flex flex-col items-center justify-center relative p-1">
+                        <i data-lucide="subtitles" class="w-6 h-6 text-slate-500" id="cycle-grid-icon"></i>
+                      </div>
+                      <span class="text-[9px] uppercase tracking-wider text-slate-500 mt-1">Utility Grid</span>
+                      <span class="text-xs font-bold text-slate-300 font-mono mt-0.5" id="cycle-grid-val">0.0 kW</span>
+                    </div>
+
+                    <!-- Solar Yield level -->
+                    <div class="flex flex-col items-center">
+                      <div class="w-12 h-14 rounded-lg bg-slate-950 border border-slate-700 flex flex-col items-center justify-center relative p-1">
+                        <i data-lucide="zap" class="w-6 h-6 text-amber-500 animate-pulse" id="cycle-yield-icon"></i>
+                      </div>
+                      <span class="text-[9px] uppercase tracking-wider text-slate-500 mt-1">Solar Yield</span>
+                      <span class="text-xs font-bold text-amber-400 font-mono mt-0.5" id="cycle-yield-val">2.8 kW</span>
+                    </div>
+
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Legend Explainer bottom text -->
+              <div class="border-t border-slate-800 pt-4 bg-slate-900/40 p-4 rounded-xl relative z-10">
+                <span class="text-[10px] text-slate-500 block uppercase font-mono tracking-widest mb-1">State Analysis</span>
+                <p class="text-xs text-slate-300 leading-relaxed" id="cycle-explanation">
+                  Dusk has ended; generation has initialized. Modern home draws 100% of morning workload from roof energy, matching standard early usage patterns cleanly.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Advanced Core Technologies -->
+      <section id="technology" class="py-20 md:py-28 bg-white" aria-labelledby="technology-title">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-xs font-semibold text-emerald-600 uppercase tracking-widest block">Quality Engineering</span>
+            <h2 id="technology-title" class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+              High-Precision Generation Mechanics
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg">
+              Interel systems combine advanced semiconductor layout designs with intelligent real-time energy routing software elements.
+            </p>
+          </div>
+
+          <!-- Grid of components -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+            
+            <!-- Tech row 1 -->
+            <div class="bg-slate-50 p-6 md:p-8 rounded-3xl border border-slate-200/60 flex flex-col sm:flex-row gap-6 relative overflow-hidden group">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-amber-500 to-yellow-400 flex items-center justify-center shadow-lg shadow-amber-500/10 shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="layers" class="w-7 h-7 text-slate-950"></i>
+              </div>
+              <div class="space-y-3">
+                <h3 class="font-display text-xl font-bold text-slate-900">Sub-nanometer Photovoltaic Cells</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  We lay multiple active silicon layers with rare microinverters pre-integrated into each modular cell cluster. This ensures shadows on one section of your roof do not interfere with generation output grids.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Premium Obsidian Cells</span>
+                  <span class="bg-indigo-100 text-indigo-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Zero-Degradation</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tech row 2 -->
+            <div class="bg-slate-50 p-6 md:p-8 rounded-3xl border border-slate-200/60 flex flex-col sm:flex-row gap-6 relative overflow-hidden group">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center shadow-lg shadow-emerald-500/10 shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="battery-charging" class="w-7 h-7 text-slate-950"></i>
+              </div>
+              <div class="space-y-3">
+                <h3 class="font-display text-xl font-bold text-slate-900">Solid-State Power Core Batteries</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Utilizes solid-state chemistry blocks, offering triple the operating thermal range and double the total cycle lifespan of conventional home lithium batteries. Safely stored in outdoor weatherproof frames.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="bg-emerald-100 text-emerald-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">13.5 kWh Units</span>
+                  <span class="bg-teal-100 text-teal-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Anti-Thermal Runaway</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tech row 3 -->
+            <div class="bg-slate-50 p-6 md:p-8 rounded-3xl border border-slate-200/60 flex flex-col sm:flex-row gap-6 relative overflow-hidden group">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-blue-500 to-indigo-400 flex items-center justify-center shadow-lg shadow-blue-500/10 shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="smartphone" class="w-7 h-7 text-slate-950"></i>
+              </div>
+              <div class="space-y-3">
+                <h3 class="font-display text-xl font-bold text-slate-900">Adaptive Core Remote App</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Gives complete oversight on energy yields, active storage volume levels, and direct savings reports in elegant interface layouts. Real-time predictive analytics flag upcoming weather shifts instantly.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="bg-blue-100 text-blue-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">iOS & Android App</span>
+                  <span class="bg-purple-100 text-purple-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Instant Telemetry</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tech row 4 -->
+            <div class="bg-slate-50 p-6 md:p-8 rounded-3xl border border-slate-200/60 flex flex-col sm:flex-row gap-6 relative overflow-hidden group">
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-tr from-violet-500 to-fuchsia-400 flex items-center justify-center shadow-lg shadow-violet-500/10 shrink-0 group-hover:scale-105 transition-transform">
+                <i data-lucide="shield" class="w-7 h-7 text-slate-950"></i>
+              </div>
+              <div class="space-y-3">
+                <h3 class="font-display text-xl font-bold text-slate-900">Hurricane-Rated Engineered Armor</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Racking mounts composed of aerospace titanium alloy matrices, rated to firmly withstand sustained wind speeds of up to 160 MPH and dense, heavy winter snow loading without distortion.
+                </p>
+                <div class="flex flex-wrap gap-2 pt-1">
+                  <span class="bg-violet-100 text-violet-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Class 4 Hail Resistance</span>
+                  <span class="bg-fuchsia-100 text-fuchsia-800 text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider">Sustained Performance</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Interactive Project Portfolio Gallery Section -->
+      <section id="portfolio" class="py-20 md:py-28 bg-slate-900 text-white relative" aria-labelledby="portfolio-title">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <!-- Header and Category Selectors -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+            <div class="space-y-4 max-w-2xl">
+              <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block font-mono">Modern Integrations</span>
+              <h2 id="portfolio-title" class="font-display text-3xl sm:text-4xl font-bold tracking-tight">
+                Architectural Milestones
+              </h2>
+              <p class="text-slate-400 text-sm sm:text-base">
+                Discover the sleek aesthetic and technical configurations of our residential, commercial, and off-grid portfolio solutions.
+              </p>
+            </div>
+
+            <!-- Filters -->
+            <div class="flex flex-wrap gap-2 border-b border-white/[0.08] pb-1" role="tablist" aria-label="Portfolio Categories">
+              <button type="button" data-portfolio-filter="all" class="portfolio-filter-btn px-4 py-2 border-b-2 border-amber-400 text-amber-400 text-xs font-bold uppercase tracking-wider transition-all focus:outline-none" role="tab" aria-selected="true">All Works</button>
+              <button type="button" data-portfolio-filter="residential" class="portfolio-filter-btn px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white text-xs font-bold uppercase tracking-wider transition-all focus:outline-none" role="tab" aria-selected="false">Residential</button>
+              <button type="button" data-portfolio-filter="commercial" class="portfolio-filter-btn px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white text-xs font-bold uppercase tracking-wider transition-all focus:outline-none" role="tab" aria-selected="false">Commercial</button>
+              <button type="button" data-portfolio-filter="storage" class="portfolio-filter-btn px-4 py-2 border-b-2 border-transparent text-slate-400 hover:text-white text-xs font-bold uppercase tracking-wider transition-all focus:outline-none" role="tab" aria-selected="false">Battery Storage</button>
+            </div>
+          </div>
+
+          <!-- Dynamic Portfolio Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+            
+            <!-- Project 1 (Residential) -->
+            <div class="portfolio-item bg-slate-950 rounded-2xl border border-white/[0.06] overflow-hidden hover:border-amber-400/40 hover:shadow-2xl transition-all duration-350" data-category="residential">
+              <!-- Visual placeholder with absolute premium gradient and styling details -->
+              <div class="relative aspect-[4/3] bg-gradient-to-tr from-slate-950 to-slate-800 p-6 flex flex-col justify-between border-b border-white/[0.06] group overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-b from-slate-900/10 via-amber-500/5 to-slate-950 opacity-40 group-hover:scale-105 transition-transform duration-500"></div>
+                <div class="flex justify-between items-center relative z-10">
+                  <span class="bg-amber-400/15 text-amber-300 text-[10px] font-bold font-mono tracking-wider px-2 py-1 rounded">RESIDENTIAL</span>
+                  <span class="text-xs font-mono text-slate-400">14.8 kW Capacity</span>
+                </div>
+                <!-- Abstract blueprint or high-end house silhouette inside styled CSS container -->
+                <div class="my-auto relative flex items-center justify-center p-6 h-28">
+                  <div class="w-full h-full rounded bg-white/[0.03] border border-white/[0.05] flex items-center justify-center relative">
+                    <i data-lucide="home" class="w-12 h-12 text-amber-400/40"></i>
+                    <div class="absolute inset-0 border-t border-amber-500/20 translate-y-6"></div>
+                    <div class="absolute inset-0 border-l border-amber-500/20 translate-x-12"></div>
+                  </div>
+                </div>
+                <!-- Energy Yield metric -->
+                <div class="flex justify-between items-end relative z-10">
+                  <span class="text-[10px] text-slate-400 font-mono">UTILITY OFF-GRID</span>
+                  <span class="text-xs font-bold text-emerald-400">92% Autonomous</span>
+                </div>
+              </div>
+              <div class="p-6 space-y-3">
+                <h3 class="font-display text-lg font-bold text-white">The Obsidian House</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                  Complete modern architectural integration leveraging Obsidian dark-cell layouts perfectly aligned against custom slate roofing beams.
+                </p>
+                <div class="pt-2 flex items-center gap-1.5 text-[10px] font-bold text-slate-400 uppercase font-mono tracking-widest">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-500"></i> Place: Aspen, CO
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 (Commercial) -->
+            <div class="portfolio-item bg-slate-950 rounded-2xl border border-white/[0.06] overflow-hidden hover:border-emerald-400/40 hover:shadow-2xl transition-all duration-350" data-category="commercial">
+              <div class="relative aspect-[4/3] bg-gradient-to-tr from-slate-950 to-slate-800 p-6 flex flex-col justify-between border-b border-white/[0.06] group overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-b from-slate-900/10 via-emerald-500/5 to-slate-950 opacity-40 group-hover:scale-105 transition-transform duration-500"></div>
+                <div class="flex justify-between items-center relative z-10">
+                  <span class="bg-emerald-400/15 text-emerald-300 text-[10px] font-bold font-mono tracking-wider px-2 py-1 rounded">COMMERCIAL</span>
+                  <span class="text-xs font-mono text-slate-400">220.5 kW Capacity</span>
+                </div>
+                <div class="my-auto relative flex items-center justify-center p-6 h-28">
+                  <div class="w-full h-full rounded bg-white/[0.03] border border-white/[0.05] flex items-center justify-center relative">
+                    <i data-lucide="building-2" class="w-12 h-12 text-emerald-400/40"></i>
+                    <div class="absolute inset-0 border-t border-emerald-500/20 -translate-y-4"></div>
+                  </div>
+                </div>
+                <div class="flex justify-between items-end relative z-10">
+                  <span class="text-[10px] text-slate-400 font-mono">UTILITY OFF-GRID</span>
+                  <span class="text-xs font-bold text-emerald-400">74% Autonomous</span>
+                </div>
+              </div>
+              <div class="p-6 space-y-3">
+                <h3 class="font-display text-lg font-bold text-white">Vanguard Industrial Core</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                  Multi-structure warehouse array generating critical factory operating energy while safely exporting daily surplus back into high-demand grids.
+                </p>
+                <div class="pt-2 flex items-center gap-1.5 text-[10px] font-bold text-slate-400 uppercase font-mono tracking-widest">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-500"></i> Place: Austin, TX
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 (Storage) -->
+            <div class="portfolio-item bg-slate-950 rounded-2xl border border-white/[0.06] overflow-hidden hover:border-amber-400/40 hover:shadow-2xl transition-all duration-350" data-category="storage">
+              <div class="relative aspect-[4/3] bg-gradient-to-tr from-slate-950 to-slate-800 p-6 flex flex-col justify-between border-b border-white/[0.06] group overflow-hidden">
+                <div class="absolute inset-0 bg-gradient-to-b from-slate-900/10 via-amber-500/5 to-slate-950 opacity-40 group-hover:scale-105 transition-transform duration-500"></div>
+                <div class="flex justify-between items-center relative z-10">
+                  <span class="bg-blue-400/15 text-blue-300 text-[10px] font-bold font-mono tracking-wider px-2 py-1 rounded">BATTERY STORAGE</span>
+                  <span class="text-xs font-mono text-slate-400">81.0 kWh Backup</span>
+                </div>
+                <div class="my-auto relative flex items-center justify-center p-6 h-28">
+                  <div class="w-full h-full rounded bg-white/[0.03] border border-white/[0.05] flex items-center justify-center relative">
+                    <i data-lucide="battery-charging" class="w-12 h-12 text-amber-400/40 animate-pulse"></i>
+                    <div class="absolute right-4 w-1.5 h-6 rounded bg-emerald-500/40"></div>
+                  </div>
+                </div>
+                <div class="flex justify-between items-end relative z-10">
+                  <span class="text-[10px] text-slate-400 font-mono">UTILITY OFF-GRID</span>
+                  <span class="text-xs font-bold text-emerald-400">100% Autonomous</span>
+                </div>
+              </div>
+              <div class="p-6 space-y-3">
+                <h3 class="font-display text-lg font-bold text-white">Meridian Off-Grid Ranch</h3>
+                <p class="text-xs text-slate-400 leading-relaxed">
+                  Remote ranch facility running 100% disconnected from regional utility grids. Dual storm backup cells ensure absolute lighting safety.
+                </p>
+                <div class="pt-2 flex items-center gap-1.5 text-[10px] font-bold text-slate-400 uppercase font-mono tracking-widest">
+                  <i data-lucide="map-pin" class="w-3.5 h-3.5 text-amber-500"></i> Place: Bozeman, MT
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Customer Testimonials with custom Slider dots -->
+      <section class="py-20 md:py-28 bg-white" aria-labelledby="testimonials-title">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-xs font-semibold text-emerald-600 uppercase tracking-widest block">Client Experiences</span>
+            <h2 id="testimonials-title" class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+              Verified Operational Trust
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Listen to the actual performance reviews from real luxury developments and family residences enjoying active Interel installations.
+            </p>
+          </div>
+
+          <!-- Testimonial Slider Frame with clean transition bindings -->
+          <div class="max-w-4xl mx-auto relative px-4">
+            
+            <!-- Cards wrap -->
+            <div class="overflow-hidden min-h-[280px]">
+              <div class="transition-all duration-500 transform" id="testimonial-slider">
+                
+                <!-- Slide 1 (Active) -->
+                <div class="testimonial-slide translate-x-0 w-full flex flex-col justify-between" data-slide-index="0">
+                  <div class="space-y-6">
+                    <div class="flex gap-1 text-amber-500 justify-center">
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                    </div>
+                    <blockquote class="text-center text-lg sm:text-xl font-medium text-slate-800 italic leading-relaxed">
+                      &ldquo;Our electric bill in Austin dropped from an average of $440 pre-installation down to a solid $12 delivery fee last month. But the real value was the seamless zero-flicker transition when power grids collapsed during the regional thunderstorm storm. Absolute security.&rdquo;
+                    </blockquote>
+                    <div class="text-center">
+                      <cite class="font-display font-bold text-slate-900 not-italic block text-base">Alastair Thorne</cite>
+                      <span class="text-xs text-slate-400 font-mono">The Obsidian Villa Owner, Austin, TX</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 2 (Hidden by JS) -->
+                <div class="testimonial-slide hidden w-full flex flex-col justify-between" data-slide-index="1">
+                  <div class="space-y-6">
+                    <div class="flex gap-1 text-amber-500 justify-center">
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                    </div>
+                    <blockquote class="text-center text-lg sm:text-xl font-medium text-slate-800 italic leading-relaxed">
+                      &ldquo;Interel worked directly with our structural engineers to ensure the solar rack layouts sat completely flush with our architectural design rules. The aesthetics are pristine, and the daily battery management is completely automated and hassle-free.&rdquo;
+                    </blockquote>
+                    <div class="text-center">
+                      <cite class="font-display font-bold text-slate-900 not-italic block text-base">Eleanor Bennett</cite>
+                      <span class="text-xs text-slate-400 font-mono">Principal Developer at Bennett Homes</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slide 3 (Hidden by JS) -->
+                <div class="testimonial-slide hidden w-full flex flex-col justify-between" data-slide-index="2">
+                  <div class="space-y-6">
+                    <div class="flex gap-1 text-amber-500 justify-center">
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                      <i data-lucide="star" class="w-5 h-5 fill-amber-500"></i>
+                    </div>
+                    <blockquote class="text-center text-lg sm:text-xl font-medium text-slate-800 italic leading-relaxed">
+                      &ldquo;The app is fascinating to monitor. Watching the battery fill up in the morning and seeing our home isolate from primary public utility grids at 5:00 PM is incredibly satisfying. Outstanding craftsmanship and excellent post-sale support.&rdquo;
+                    </blockquote>
+                    <div class="text-center">
+                      <cite class="font-display font-bold text-slate-900 not-italic block text-base">Marcus Vance</cite>
+                      <span class="text-xs text-slate-400 font-mono">Zero-Carbon Architect, Seattle, WA</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Dots controls & Arrows navigation -->
+            <div class="flex items-center justify-between mt-10">
+              <button type="button" id="prev-slide" class="w-10 h-10 rounded-full border border-slate-200 hover:border-amber-400 flex items-center justify-center text-slate-600 hover:text-slate-900 transition-all focus:outline-none" aria-label="Previous testimonial">
+                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+              </button>
+              
+              <div class="flex gap-2">
+                <button type="button" class="slide-dot w-2.5 h-2.5 rounded-full bg-amber-500 focus:outline-none" data-target-index="0" aria-label="View testimonial 1"></button>
+                <button type="button" class="slide-dot w-2.5 h-2.5 rounded-full bg-slate-200 hover:bg-slate-300 focus:outline-none" data-target-index="1" aria-label="View testimonial 2"></button>
+                <button type="button" class="slide-dot w-2.5 h-2.5 rounded-full bg-slate-200 hover:bg-slate-300 focus:outline-none" data-target-index="2" aria-label="View testimonial 3"></button>
+              </div>
+
+              <button type="button" id="next-slide" class="w-10 h-10 rounded-full border border-slate-200 hover:border-amber-400 flex items-center justify-center text-slate-600 hover:text-slate-900 transition-all focus:outline-none" aria-label="Next testimonial">
+                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+              </button>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Advanced Interactive Accordion FAQ Section -->
+      <section id="faq" class="py-20 md:py-28 bg-slate-50 border-t border-slate-200/60" aria-labelledby="faq-title">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+            <span class="text-xs font-semibold text-emerald-600 uppercase tracking-widest block">Informed Purchases</span>
+            <h2 id="faq-title" class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+              Solar Decision Framework
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Learn about structural deployment, physical battery lifetimes, and regulatory tax incentives.
+            </p>
+          </div>
+
+          <!-- Collapsible list -->
+          <div class="space-y-4" id="faq-accordion">
+            
+            <!-- Item 1 -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all duration-300" id="faq-item-1">
+              <button type="button" class="accordion-head w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" aria-expanded="false" aria-controls="faq-ans-1">
+                <span class="font-display font-bold text-slate-900 sm:text-base text-sm">How does the 30% Federal ITC Tax Credit work?</span>
+                <i data-lucide="plus" class="w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+              </button>
+              <div id="faq-ans-1" class="accordion-panel hidden px-6 pb-6 border-t border-slate-50 pt-4">
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  The Investment Tax Credit (ITC) allows you to deduct 30% of your total solar installation cost directly from your total federal taxes. This deduction applies to panels, hardware mountings, wiring inverters, and battery storage subsystems. If your federal tax bill is lower than the 30% discount value, the remainder rolls over safely into subsequent operating fiscal years.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all duration-300" id="faq-item-2">
+              <button type="button" class="accordion-head w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" aria-expanded="false" aria-controls="faq-ans-2">
+                <span class="font-display font-bold text-slate-900 sm:text-base text-sm">What is the physical lifespan of the cells and battery core?</span>
+                <i data-lucide="plus" class="w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+              </button>
+              <div id="faq-ans-2" class="accordion-panel hidden px-6 pb-6 border-t border-slate-50 pt-4">
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Our Monocrystalline Photovoltaic cells carry an elite 25-Year Linear Yield Warranty, certifying they will sustain at least 92% of original generating capacity in year 25. The solid-state Interel Matrix Storage core is rated for over 6,000 deep operating recharge cycles, reflecting roughly 15 years of uninterrupted daily shift patterns before dropping below 80% capacity.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all duration-300" id="faq-item-3">
+              <button type="button" class="accordion-head w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" aria-expanded="false" aria-controls="faq-ans-3">
+                <span class="font-display font-bold text-slate-900 sm:text-base text-sm">How is roof integrity safeguarded during panel racking?</span>
+                <i data-lucide="plus" class="w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+              </button>
+              <div id="faq-ans-3" class="accordion-panel hidden px-6 pb-6 border-t border-slate-50 pt-4">
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Rooftop integrity is our highest operational priority. We utilize premium watertight flashing plates double-insulated with heavy polymer seals on all anchor bolts, completely isolating wooden trusses from rain exposure. We guarantee absolute zero-leak waterproofing on our installation anchor points for 10 full years.
+                </p>
+              </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all duration-300" id="faq-item-4">
+              <button type="button" class="accordion-head w-full px-6 py-5 flex items-center justify-between text-left focus:outline-none" aria-expanded="false" aria-controls="faq-ans-4">
+                <span class="font-display font-bold text-slate-900 sm:text-base text-sm">How do microinverters compare to traditional string string inverters?</span>
+                <i data-lucide="plus" class="w-5 h-5 text-slate-500 transition-transform duration-300"></i>
+              </button>
+              <div id="faq-ans-4" class="accordion-panel hidden px-6 pb-6 border-t border-slate-50 pt-4">
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Traditional string inverters link all panels like a line of lights—if a single panel is shaded, the ENTIRE system output collapses to that shaded level. Interel microinverters sit beneath EACH individual panel independently. If shadow falls on one panel, all others continue pumping out high-efficiency yields unhindered.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Advanced Consultation Call form with client validation feedback -->
+      <section id="consultation" class="py-20 md:py-28 bg-slate-900 text-white relative overflow-hidden" aria-labelledby="consultation-title">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,_var(--tw-gradient-stops))] from-amber-500/10 via-slate-900/40 to-slate-900 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            <!-- LHS copywriting text -->
+            <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+              <span class="text-xs font-semibold text-amber-400 uppercase tracking-widest block font-mono">Pristine Consultation Proposal</span>
+              <h2 id="consultation-title" class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight">
+                Secure Your Complete Custom Roof Model
+              </h2>
+              <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl mx-auto lg:mx-0">
+                Submit details regarding your architectural property limits. We use advanced high-definition satellite modeling software to create full 3D irradiance simulations of your roof without visiting your house.
+              </p>
+
+              <!-- Features checklist inside copy column -->
+              <div class="space-y-3.5 max-w-md mx-auto lg:mx-0 pt-4 text-left">
+                <div class="flex items-start gap-3">
+                  <div class="w-5 h-5 rounded bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[2.5]"></i>
+                  </div>
+                  <p class="text-xs text-slate-300"><span class="font-bold text-white">Full custom blueprint</span> detailing precise solar flow vectors mapping panel overlays on your roof structure.</p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-5 h-5 rounded bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[2.5]"></i>
+                  </div>
+                  <p class="text-xs text-slate-300"><span class="font-bold text-white">Guaranteed fixed proposal pricing</span> holding credit limits stable for 180 continuous operating calendar days.</p>
+                </div>
+                <div class="flex items-start gap-3">
+                  <div class="w-5 h-5 rounded bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0 mt-0.5">
+                    <i data-lucide="check" class="w-3.5 h-3.5 stroke-[2.5]"></i>
+                  </div>
+                  <p class="text-xs text-slate-300"><span class="font-bold text-white">Onsite assessment protocol coordination</span> at zero upfront obligation or subsequent invoicing.</p>
+                </div>
+              </div>
+
+              <!-- Customer hotline footer -->
+              <div class="pt-6 border-t border-white/[0.08] max-w-xs mx-auto lg:mx-0 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/10 flex items-center justify-center text-amber-400">
+                  <i data-lucide="headset" class="w-5 h-5"></i>
+                </div>
+                <div class="text-left">
+                  <span class="text-[10px] text-slate-400 block font-mono">TECHNICAL SUPPORT LINES</span>
+                  <a href="tel:+18005553735" class="text-sm font-bold text-white hover:text-amber-400 transition-colors">1-800-555-EREL</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- RHS consultation form container -->
+            <div class="lg:col-span-6 bg-slate-950 p-6 sm:p-8 rounded-3xl border border-white/[0.08] relative">
+              
+              <!-- Success modal overlay (Hidden by default, shown by JS on form submit) -->
+              <div id="con-success-card" class="hidden absolute inset-0 bg-slate-950 rounded-3xl z-20 flex flex-col items-center justify-center p-6 text-center space-y-6">
+                <div class="w-16 h-16 rounded-full bg-emerald-500/10 border-2 border-emerald-500 flex items-center justify-center text-emerald-400 animate-bounce">
+                  <i data-lucide="party-popper" class="w-8 h-8"></i>
+                </div>
+                <div class="space-y-2">
+                  <h3 class="font-display text-2xl font-bold text-white">Irradiance Analysis Scheduled!</h3>
+                  <p class="text-slate-400 text-sm max-w-sm">
+                    Thank you <span id="success-client-name" class="font-bold text-amber-400 block sm:inline">client</span>. Our engineering advisors are already analyzing satellite layers mapping your roof coords.
+                  </p>
+                </div>
+                <div class="bg-slate-900/60 p-4 rounded-xl border border-white/[0.05] text-xs text-slate-300 max-w-sm font-mono flex items-start gap-1.5 justify-start text-left">
+                  <i data-lucide="calendar" class="w-4.5 h-4.5 text-amber-500 shrink-0 mt-0.5"></i>
+                  <span>An advisory specialist will place a brief phone validation follow-up to coordinate full model logs within 24 working hours.</span>
+                </div>
+                <button type="button" id="success-dismiss-btn" class="inline-flex items-center justify-center px-6 py-2.5 rounded-xl text-xs font-bold text-slate-950 bg-amber-400 hover:bg-amber-300 transition-all">
+                  RESET CONTACT FORM
+                </button>
+              </div>
+
+              <form action="#" id="proposal-form" class="space-y-5" novalidate>
+                
+                <!-- Full name input field -->
+                <div class="space-y-1.5">
+                  <label for="contact-name" class="text-xs font-semibold text-slate-200 uppercase tracking-wider block">Full Name</label>
+                  <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-500">
+                      <i data-lucide="user" class="w-4 h-4"></i>
+                    </span>
+                    <input 
+                      type="text" 
+                      id="contact-name" 
+                      required 
+                      placeholder="Jane Doe" 
+                      class="w-full bg-slate-900 border border-white/10 hover:border-white/20 focus:border-amber-400/80 text-white rounded-xl py-3 pl-11 pr-4 text-sm outline-none transition-all focus:ring-1 focus:ring-amber-400/30"
+                      aria-required="true"
+                    />
+                  </div>
+                  <span class="text-[10px] text-rose-400 font-mono hidden" id="error-name">Please specify your full name.</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <!-- Email input -->
+                  <div class="space-y-1.5">
+                    <label for="contact-email" class="text-xs font-semibold text-slate-200 uppercase tracking-wider block">Email Address</label>
+                    <div class="relative">
+                      <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-500">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                      </span>
+                      <input 
+                        type="email" 
+                        id="contact-email" 
+                        required 
+                        placeholder="jane@interel-energy.com" 
+                        class="w-full bg-slate-900 border border-white/10 hover:border-white/20 focus:border-amber-400/80 text-white rounded-xl py-3 pl-11 pr-4 text-sm outline-none transition-all focus:ring-1 focus:ring-amber-400/30"
+                        aria-required="true"
+                      />
+                    </div>
+                    <span class="text-[10px] text-rose-400 font-mono hidden" id="error-email">Specify a valid email address.</span>
+                  </div>
+
+                  <!-- Phone number -->
+                  <div class="space-y-1.5">
+                    <label for="contact-phone" class="text-xs font-semibold text-slate-200 uppercase tracking-wider block">Phone Number</label>
+                    <div class="relative">
+                      <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-500">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                      </span>
+                      <input 
+                        type="tel" 
+                        id="contact-phone" 
+                        required 
+                        placeholder="(555) 019-2834" 
+                        class="w-full bg-slate-900 border border-white/10 hover:border-white/20 focus:border-amber-400/80 text-white rounded-xl py-3 pl-11 pr-4 text-sm outline-none transition-all focus:ring-1 focus:ring-amber-400/30"
+                        aria-required="true"
+                      />
+                    </div>
+                    <span class="text-[10px] text-rose-400 font-mono hidden" id="error-phone">Provide a primary contact phone number.</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <!-- Street Address -->
+                  <div class="space-y-1.5 col-span-1 sm:col-span-2">
+                    <label for="contact-address" class="text-xs font-semibold text-slate-200 uppercase tracking-wider block">Installation Street Address</label>
+                    <div class="relative">
+                      <span class="absolute inset-y-0 left-0 pl-3.5 flex items-center text-slate-500">
+                        <i data-lucide="map-pin" class="w-4 h-4"></i>
+                      </span>
+                      <input 
+                        type="text" 
+                        id="contact-address" 
+                        required 
+                        placeholder="742 Evergreen Terrace" 
+                        class="w-full bg-slate-900 border border-white/10 hover:border-white/20 focus:border-amber-400/80 text-white rounded-xl py-3 pl-11 pr-4 text-sm outline-none transition-all focus:ring-1 focus:ring-amber-400/30"
+                        aria-required="true"
+                      />
+                    </div>
+                    <span class="text-[10px] text-rose-400 font-mono hidden" id="error-address">Street address is mandatory for satellite mapping models.</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <!-- Monthly bill (auto-populated or customized) -->
+                  <div class="space-y-1.5">
+                    <label for="contact-bill" class="text-xs font-semibold text-slate-200 uppercase tracking-wider block">Estimated Electric Bill / month</label>
+                    <select id="contact-bill" class="w-full bg-slate-900 border border-white/10 text-white rounded-xl py-3 px-4 text-sm outline-none transition-all focus:border-amber-400/80">
+                      <option value="100-200">$100 - $200</option>
+                      <option value="200-400" selected>$200 - $400</option>
+                      <option value="400-600">$400 - $600</option>
+                      <option value="600-800">$600 - $800</option>
+                      <option value="800+">$800+</option>
+                    </select>
+                  </div>
+
+                  <!-- Target battery timeline -->
+                  <div class="space-y-1.5">
+                    <label for="contact-interest" class="text-xs font-semibold text-slate-200 uppercase tracking-wider block font-sans">Primary System Focus</label>
+                    <select id="contact-interest" class="w-full bg-slate-900 border border-white/10 text-white rounded-xl py-3 px-4 text-sm outline-none transition-all focus:border-amber-400/80">
+                      <option value="solar-only" selected>Solar Array Only</option>
+                      <option value="solar-battery">Solar Array + Power Backup</option>
+                      <option value="battery-retrofit">Add Battery to Existing Solar</option>
+                      <option value="commercial-grid">Commercial Power Grid Solutions</option>
+                    </select>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" id="proposal-submit-btn" class="w-full inline-flex items-center justify-center py-4 bg-amber-400 hover:bg-amber-300 active:bg-amber-500 rounded-2xl font-bold tracking-wider text-slate-950 text-sm transition-all focus:outline-none hover:scale-[1.01] shadow-lg shadow-amber-500/10 mt-2 hover:cursor-pointer">
+                  SECURE MY ROOF PROPOSAL
+                  <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
+                </button>
+
+                <p class="text-[10px] text-slate-500 text-center leading-relaxed">
+                  By submitting, you agree to receive automated advisory alerts. We value privacy — absolute zero marketing spam, zero third-party lists selling.
+                </p>
+
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Site Footer Section -->
+    <footer class="bg-slate-950 text-slate-400 border-t border-white/[0.06] pt-16 pb-12 relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 border-b border-white/[0.06] pb-12 mb-12">
+          
+          <!-- Column 1 Company logo & details (5 cols) -->
+          <div class="md:col-span-5 space-y-6">
+            <a href="#" class="flex items-center gap-2.5 group">
+              <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-amber-500 to-yellow-400 flex items-center justify-center">
+                <i data-lucide="sun" class="w-5 h-5 text-slate-950 stroke-[2.5]"></i>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-display text-xl font-bold tracking-tight text-white leading-none">interel</span>
+                <span class="text-[8px] text-amber-500 tracking-[0.25em] font-semibold uppercase leading-none mt-1">Solar Tech</span>
+              </div>
+            </a>
+            <p class="text-sm text-slate-300 max-w-sm leading-relaxed">
+              Engineering architectural Photovoltaic solutions designed for structural harmony, severe tax offset yields, and permanent gridside independence.
+            </p>
+
+            <!-- Rolling Clean Megawatt counter demonstration -->
+            <div class="bg-slate-900 border border-white/[0.05] p-4 rounded-xl flex items-center justify-between max-w-xs">
+              <div class="flex items-center gap-2.5">
+                <i data-lucide="zap" class="w-4 h-4 text-amber-400 animate-pulse"></i>
+                <div class="flex flex-col">
+                  <span class="text-[9px] text-slate-500 font-mono uppercase tracking-wider">TOTAL CLEAN POWER PRODUCED</span>
+                  <span class="text-xs font-bold text-white font-mono" id="rolling-clean-counter">
+                    152,481.00 MWh
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2 Links (3 cols) -->
+          <div class="md:col-span-3 space-y-4">
+            <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-200">Interactive Solutions</h4>
+            <ul class="space-y-2.5 text-xs">
+              <li><a href="#benefits" class="hover:text-amber-400 transition-colors">Residential Systems</a></li>
+              <li><a href="#technology" class="hover:text-amber-400 transition-colors">Obsidian Photovoltaic Cells</a></li>
+              <li><a href="#energy-cycle" class="hover:text-amber-400 transition-colors">Matrix Power Batteries</a></li>
+              <li><a href="#estimator" class="hover:text-amber-400 transition-colors">Live Savings Calculator</a></li>
+              <li><a href="#faq" class="hover:text-amber-400 transition-colors">Decision Architecture FAQs</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3 Links (2 cols) -->
+          <div class="md:col-span-2 space-y-4">
+            <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-200">Regulatory & Tax</h4>
+            <ul class="space-y-2.5 text-xs">
+              <li><a href="#benefits" class="hover:text-amber-400 transition-colors">The 30% Solar ITC</a></li>
+              <li><a href="#" class="hover:text-amber-400 transition-colors">State Inclusions</a></li>
+              <li><a href="#" class="hover:text-amber-400 transition-colors">Net Metering Billing</a></li>
+              <li><a href="#" class="hover:text-amber-400 transition-colors">Financing Arrays</a></li>
+              <li><a href="#" class="hover:text-amber-400 transition-colors">Property Value Appreciation</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4 Contact Details (2 cols) -->
+          <div class="md:col-span-2 space-y-4">
+            <h4 class="text-xs font-semibold uppercase tracking-widest text-slate-200">Our Offices</h4>
+            <ul class="space-y-2.5 text-xs select-none">
+              <li class="flex items-start gap-1.5 leading-relaxed">
+                <i data-lucide="map-pin" class="w-4 h-4 text-amber-500 shrink-0"></i>
+                <span>600 Congress Ave.<br>Austin, TX 78701</span>
+              </li>
+              <li class="flex items-center gap-1.5">
+                <i data-lucide="phone" class="w-4 h-4 text-emerald-500 shrink-0"></i>
+                <a href="tel:+18005553735" class="hover:text-amber-400">1-800-555-EREL</a>
+              </li>
+              <li class="flex items-center gap-1.5">
+                <i data-lucide="mail" class="w-4 h-4 text-slate-500 shrink-0"></i>
+                <span>advisory@interel.co</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Inner bottom copyright band -->
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-xs select-none text-slate-500">
+          <p>&copy; 2026 Interel Energy Technology Inc. All rights reserved.</p>
+          <div class="flex gap-4">
+            <a href="#" class="hover:text-amber-400">Privacy Policy</a>
+            <a href="#" class="hover:text-amber-400">Terms of Licensing</a>
+            <a href="#" class="hover:text-amber-400">Rooftop Sat Models disclaimer</a>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- Core Javascript Code -->
+    <script type="module" src="/src/main.js"></script>
+
+  </body>
+</html>

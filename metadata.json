@@ -1,0 +1,6 @@
+{
+  "name": "Interel",
+  "description": "A elegant and highly polished website for Interel, a premium solar installation brand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
